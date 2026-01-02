@@ -29,7 +29,7 @@ The focus of this project is on:
 - Python
 - FastAPI
 
-The backend is used only for limited purposes, such as serving the resume file and handling basic API routes.
+The backend is used for limited purposes, such as serving the resume file and handling basic API routes.
 
 ---
 
@@ -51,8 +51,6 @@ The backend is used only for limited purposes, such as serving the resume file a
 │   └── .env
 │
 └── README.md
-
----
 
 ## Resume
 
