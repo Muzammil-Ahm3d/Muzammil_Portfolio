@@ -52,8 +52,7 @@ The backend is used only for limited purposes, such as serving the resume file a
 │
 └── README.md
 
-
-## Resume
+---
 
 ## Resume
 
