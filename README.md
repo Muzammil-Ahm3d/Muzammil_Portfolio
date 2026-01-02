@@ -55,7 +55,7 @@ The backend is used for limited purposes, such as serving the resume file and ha
 ## Resume
 
 The resume is served as a static file via a backend endpoint:
-
+```text
 GET /api/resume/download
 
 ---
